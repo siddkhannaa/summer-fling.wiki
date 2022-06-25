@@ -1,4 +1,4 @@
-Pages
+**Pages**
 * [About](https://github.com/siddkhannaa/SummerThing/wiki/About)
-* [Techstack]
-* [Contact]
+* [Techstack](https://github.com/siddkhannaa/SummerThing/wiki/Techstack)
+* [Contact](https://github.com/siddkhannaa/SummerThing/wiki/Contact)
