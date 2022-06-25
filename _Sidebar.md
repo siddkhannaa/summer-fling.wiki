@@ -1,1 +1,4 @@
-this is a sidebar
+Pages
+* [About]
+* [Techstack]
+* [Contact]
