@@ -1,1 +1,1 @@
-Welcome to the SummerThing wiki!
+Welcome to the Summer Fling wiki!
