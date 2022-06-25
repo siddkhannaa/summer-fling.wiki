@@ -4,8 +4,5 @@
 * HTML
 * CSS
 
-**BackEnd**
-* bonk
-
-**API**
+**Backend**
 * [Love Calculator API](https://rapidapi.com/ajith/api/love-calculator/)
