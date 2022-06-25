@@ -1,3 +1,3 @@
-Welcome to the [SummerThing] wiki!
+Welcome to the Summer Fling wiki!
 
-The [SummerThing] aims to discover the compatibility between two unknowing individuals 😍. Submission for FreyHacks 2022.
+The Summer Fling aims to discover the compatibility between two unknowing individuals 😍. Submission for FreyHacks 2022.
