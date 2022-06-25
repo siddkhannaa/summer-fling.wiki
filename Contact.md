@@ -2,7 +2,7 @@ Meet the team!
 
 **Kevin** <br>
 Responsible for ...
-* [Github](https://github.com/siddkhannaa/)
+* [Github](https://github.com/0x534b)
 * [LinkedIn]()
 
 **Sid** <br>
@@ -12,7 +12,7 @@ Responsible for ...
 
 **Elyssia** <br>
 Responsible for ...
-* [Github](https://github.com/siddkhannaa/)
+* [Github](https://github.com/plumppiggy)
 * [LinkedIn]()
 
 **Angela** <br>
