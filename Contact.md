@@ -1,9 +1,21 @@
 Meet the team!
 
-**Kevin**
+**Kevin** <br>
+Responsible for ...
+* [Github](https://github.com/siddkhannaa/)
+* [LinkedIn]()
 
-**Sid**
+**Sid** <br>
+Responsible for ...
+* [Github](https://github.com/siddkhannaa/)
+* [LinkedIn]()
 
-**Elyssia**
+**Elyssia** <br>
+Responsible for ...
+* [Github](https://github.com/siddkhannaa/)
+* [LinkedIn]()
 
-**Angela**
+**Angela** <br>
+Responsible for ...
+* [Github](https://github.com/torotuna/)
+* [LinkedIn]()
