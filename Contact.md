@@ -5,7 +5,7 @@ CI and deployment, making things go
 * [Github](https://github.com/0x534b)
 
 **Sidd** <br>
-Responsible for frontend and general maintenance
+Responsible for div centering and general maintenance
 * [Github](https://github.com/siddkhannaa/)
 
 **Elysia** <br>
