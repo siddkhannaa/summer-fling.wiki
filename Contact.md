@@ -1,17 +1,17 @@
 Meet the team!
 
 **Kevin** <br>
-Responsible for ...
+CI and deployment, making things go
 * [Github](https://github.com/0x534b)
 
-**Sid** <br>
+**Sidd** <br>
 Responsible for ...
 * [Github](https://github.com/siddkhannaa/)
 
 **Elysia** <br>
-Responsible for ...
+Our React guru
 * [Github](https://github.com/plumppiggy)
 
 **Angela** <br>
-Responsible for ...
+Responsible for docs and generally prettifying the site
 * [Github](https://github.com/torotuna/)
